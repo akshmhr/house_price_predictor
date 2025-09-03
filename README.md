@@ -8,8 +8,7 @@ It is trained on housing datasets and supports custom input for generating predi
 ## 🔑 Key Highlights  
 - End-to-end pipeline: data preprocessing → model training → evaluation → predictions  
 - Handles missing values, feature scaling, and encoding  
-- Exports predictions directly to `output.csv`  
-- Includes visualization of model predictions (`results/sample_prediction.png`)  
+- Exports predictions directly to `output.csv`    
 - Modular code for easy experimentation with different algorithms  
 
 ---
@@ -21,11 +20,8 @@ house_price_predictor/
 │── input.csv # Input file for predictions
 │── output.csv # Predicted house prices
 │── requirements.txt # Python dependencies
-│── results/
-│ └── sample_prediction.png # Example prediction visualization
 │── models/
-│ └── model.pkl
-│ └── pipeline.pkl
+│ └── README.md # Instructions about models (pickles excluded from repo)
 │── README.md
 │── .gitignore
 
@@ -46,11 +42,11 @@ pip install -r requirements.txt
 ---
 
 ## 📦 Models
-Pre-trained model and pipeline pickle files are included in the `models/` directory.  
-- `model.pkl` → Trained regression model  
-- `pipeline.pkl` → Preprocessing pipeline (scaling, encoding, etc.)  
+The trained model (model.pkl) and preprocessing pipeline (pipeline.pkl) are not included in this repository because of GitHub’s file size limits.
+👉 You can:
+Train your own model using main.py and housing.csv
 
-You can directly use them without retraining:  
+Example usage after placing models:
 
 ```python
 import joblib
